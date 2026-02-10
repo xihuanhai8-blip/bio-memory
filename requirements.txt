@@ -1,0 +1,10 @@
+# requirements.txt
+# 运行时依赖
+
+# 可选：语义搜索
+# sentence-transformers>=2.2.0
+
+# 可选：YAML 配置
+# PyYAML>=6.0
+
+# 基础依赖（Python 标准库即可）
